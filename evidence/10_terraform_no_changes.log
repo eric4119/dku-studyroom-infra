@@ -1,0 +1,17 @@
+data.cloudstack_service_offering.small: Reading...
+data.cloudstack_template.ubuntu: Reading...
+data.cloudstack_zone.dku: Reading...
+data.cloudstack_service_offering.medium: Reading...
+data.cloudstack_zone.dku: Read complete after 0s [id=[UUID]]
+data.cloudstack_service_offering.medium: Read complete after 0s [id=[UUID]]
+data.cloudstack_service_offering.small: Read complete after 0s [id=[UUID]]
+data.cloudstack_template.ubuntu: Read complete after 0s [id=[UUID]]
+cloudstack_instance.app2: Refreshing state... [id=[UUID]]
+cloudstack_instance.web_test: Refreshing state... [id=[UUID]]
+cloudstack_instance.lb: Refreshing state... [id=[UUID]]
+cloudstack_instance.db: Refreshing state... [id=[UUID]]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

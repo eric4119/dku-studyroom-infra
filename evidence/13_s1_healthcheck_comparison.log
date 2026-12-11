@@ -1,0 +1,15 @@
+격리 시험 | 로드 밸런서 VM 내부의 별도 HAProxy 두 개와 시험 HTTP 서버
+HAProxy version 2.8.30-0ubuntu0.24.04.2 2026/10/27 - https://haproxy.org/
+Status: long-term supported branch - will stop receiving fixes around Q2 2028.
+Known bugs: http://www.haproxy.org/bugs/bugs-2.8.30.html
+Running on: Linux 6.8.0-71-generic #71-Ubuntu SMP PREEMPT_DYNAMIC Tue Jul 22 16:52:38 UTC 2025 x86_64
+기준 inter 2s / 비교 inter 1s | fall 2, rise 2 동일
+동일 502 장애 7초 × 3회 | 0.25초 간격으로 상태와 요청 결과 확인
+1회 기준 | 제외 3.00초 | 재편입 4.00초 | 장애 중 502 6건 | 다른 오류 0건
+1회 비교 | 제외 1.25초 | 재편입 1.25초 | 장애 중 502 2건 | 다른 오류 0건
+2회 기준 | 제외 3.25초 | 재편입 2.25초 | 장애 중 502 6건 | 다른 오류 0건
+2회 비교 | 제외 1.50초 | 재편입 1.50초 | 장애 중 502 3건 | 다른 오류 0건
+3회 기준 | 제외 3.25초 | 재편입 2.25초 | 장애 중 502 7건 | 다른 오류 0건
+3회 비교 | 제외 1.50초 | 재편입 1.50초 | 장애 중 502 3건 | 다른 오류 0건
+요약 기준 | 제외 중앙값 3.25초 | 재편입 중앙값 2.25초 | 502 합계 19건 | 다른 오류 합계 0건
+요약 비교 | 제외 중앙값 1.50초 | 재편입 중앙값 1.50초 | 502 합계 8건 | 다른 오류 합계 0건

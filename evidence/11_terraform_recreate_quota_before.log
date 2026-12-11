@@ -1,0 +1,70 @@
+시험 폴더: [TEMP_PATH]
+시험 VM: dku-studyroom-repro-1210211633
+Initializing the backend...
+
+Initializing provider plugins...
+- Reusing previous version of cloudstack/cloudstack from the dependency lock file
+- Installing cloudstack/cloudstack v0.5.0...
+- Installed cloudstack/cloudstack v0.5.0 (self-signed, key ID 484248210EE3D884)
+Partner and community providers are signed by their developers.
+If you'd like to know more about provider signing, you can read about it here:
+https://developer.hashicorp.com/terraform/cli/plugins/signing
+
+Terraform has been successfully initialized!
+
+You may now begin working with Terraform. Try running "terraform plan" to see
+any changes that are required for your infrastructure. All Terraform commands
+should now work.
+
+If you ever set or change modules or backend configuration for Terraform,
+rerun this command to reinitialize your working directory. If you forget, other
+commands will detect it and remind you to do so if necessary.
+1. 시험 VM 생성
+data.cloudstack_service_offering.small: Reading...
+data.cloudstack_zone.dku: Reading...
+data.cloudstack_template.ubuntu: Reading...
+data.cloudstack_zone.dku: Read complete after 0s [id=[UUID]]
+data.cloudstack_service_offering.small: Read complete after 0s [id=[UUID]]
+data.cloudstack_template.ubuntu: Read complete after 0s [id=[UUID]]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # cloudstack_instance.web_test will be created
+  + resource "cloudstack_instance" "web_test" {
+      + display_name     = "dku-studyroom-repro-1210211633"
+      + expunge          = true
+      + group            = (known after apply)
+      + id               = (known after apply)
+      + ip_address       = (known after apply)
+      + name             = "dku-studyroom-repro-1210211633"
+      + network_id       = "[UUID]"
+      + project          = (known after apply)
+      + root_disk_size   = 20
+      + service_offering = "[UUID]"
+      + start_vm         = true
+      + tags             = (known after apply)
+      + template         = "[UUID]"
+      + uefi             = false
+      + user_data        = "e2e36f490e506afd90e5ef151f239a5450ad4de8"
+      + zone             = "DKU"
+    }
+
+Plan: 1 to add, 0 to change, 0 to destroy.
+
+Do you want to perform these actions?
+  Terraform will perform the actions described above.
+  Only 'yes' will be accepted to approve.
+
+  Enter a value: 
+cloudstack_instance.web_test: Creating...
+
+Error: Error creating the new instance dku-studyroom-repro-1210211633: CloudStack API error 535 (CSExceptionErrorCode: 9999): Maximum amount of resources of Type = 'primary_storage' for Account Name = [ACCOUNT_ID] in Domain Id = 3 is exceeded: Account Resource Limit = (120.00 GB) 128849018880, Current Account Resource Amount = (120.00 GB) 128849018880, Current Account Resource Reservation = (0 bytes) 0, Requested Resource Amount = (20.00 GB) 21474836480.
+
+  with cloudstack_instance.web_test,
+  on main.tf line 20, in resource "cloudstack_instance" "web_test":
+  20: resource "cloudstack_instance" "web_test" {
+

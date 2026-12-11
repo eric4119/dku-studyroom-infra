@@ -1,0 +1,14 @@
+Success! The configuration is valid.
+
+TFLint version 0.66.0
++ ruleset.terraform (0.17.0-bundled)
+All plugins are already installed
+1 issue(s) found:
+
+Warning: terraform "required_version" attribute is required (terraform_required_version)
+
+  on provider.tf line 1:
+   1: terraform {
+
+Reference: https://github.com/terraform-linters/tflint-ruleset-terraform/blob/v0.17.0/docs/rules/terraform_required_version.md
+

@@ -1,0 +1,5 @@
+PASS 실제 Terraform 계획 | VM 4대, 최대 루트 디스크 20 GiB
+적용 규칙 | VM 4대 이하, VM당 루트 디스크 20 GiB 이하
+PASS 위반 시험 | VM 5대가 상한 4대를 초과
+PASS 위반 시험 | cloudstack_instance.app2 루트 디스크 21 GiB가 상한 20 GiB를 초과
+위반 시험은 메모리의 시험 입력만 변경함

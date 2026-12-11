@@ -1,0 +1,14 @@
+[Unit]
+Description=Study Room Reservation API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/studyroom-api
+EnvironmentFile=/etc/studyroom-api.env
+ExecStart=/usr/bin/gunicorn --workers 2 --bind 127.0.0.1:8000 app:app
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
